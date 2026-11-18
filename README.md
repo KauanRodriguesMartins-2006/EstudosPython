@@ -96,22 +96,19 @@ Aplicação CLI para:
 
 ---
 
-# Módulo 4 — SQLite3 🟨
+# Módulo 4 — SQLite3 ✅
 
-## Aula 1 — Introdução a Bancos de Dados
-- O que é banco de dados
-- Tabelas
-- Registros
-- Colunas
-- Chave primária
-- Banco relacional
-- SQL
-- SQLite
-- SQLite x MySQL/MariaDB
+## Conteúdo estudado
+
+### Fundamentos de Banco de Dados
+- Conceitos de bancos de dados relacionais
+- Tabelas, registros e colunas
+- Chaves primárias e estrangeiras
 - CRUD
+- SQLite e SQL
+- Conexão com Python usando `sqlite3`
 
-## Próximas aulas
-- `sqlite3`
+### Operações básicas
 - `connect()`
 - `cursor()`
 - `execute()`
@@ -120,20 +117,66 @@ Aplicação CLI para:
 - `CREATE TABLE`
 - `INSERT`
 - `SELECT`
-- `WHERE`
-- `fetchone()`
-- `fetchall()`
 - `UPDATE`
 - `DELETE`
-- Parâmetros com `?`
-- Tratamento de erros
-- Organização do acesso ao banco
-- Integração API + SQLite
+- `fetchone()` e `fetchall()`
+
+### Consultas e filtros
+- `WHERE`
+- `AND` e `OR`
+- `LIKE` e `BETWEEN`
+- `ORDER BY` e `LIMIT`
+- `COUNT()`, `MIN()`, `MAX()` e `AVG()`
+- `DISTINCT`
+- `GROUP BY` e `HAVING`
+- `JOIN` e `LEFT JOIN`
+- Subqueries
+- `UNION` e `UNION ALL`
+- `CASE WHEN`
+- `COALESCE()` e `NULLIF()`
+- `CAST()`
+
+### Recursos avançados
+- Parâmetros SQL com `?`
+- Prevenção contra SQL Injection
+- Tratamento de erros com `try/except`
+- Transações
+- `COMMIT`, `ROLLBACK` e `SAVEPOINT`
+- Índices e `EXPLAIN QUERY PLAN`
+- Foreign Keys e integridade referencial
+- `ON DELETE CASCADE` e `ON DELETE RESTRICT`
+- Views
+- Triggers
+- Auditoria e histórico de alterações
+
+### Integração e aplicação prática
+- Integração entre Python, SQLite e APIs
+- Manipulação de dados recebidos de APIs
+- Validação de dados
+- Relacionamento entre tabelas
+- Consultas e relatórios
+- Organização de operações no banco de dados
 
 ## Projeto Final
-**Sistema de Cadastro com SQLite**
 
----
+**Sistema de Gerenciamento de uma Pequena Loja**
+
+Aplicação desenvolvida em Python com SQLite3 para gerenciar clientes, produtos, pedidos, estoque e histórico de operações.
+
+Principais funcionalidades:
+- Cadastro, consulta, atualização e remoção lógica de clientes.
+- Cadastro e gerenciamento de produtos.
+- Controle de estoque e entrada de novos produtos.
+- Criação e gerenciamento de pedidos.
+- Pedidos com múltiplos produtos e quantidades.
+- Validação de disponibilidade de estoque.
+- Controle de status dos pedidos.
+- Cancelamento de pedidos com devolução de estoque.
+- Relatórios de clientes, produtos e pedidos.
+- Histórico de operações.
+- Utilização de chaves estrangeiras, Views e Triggers.
+
+**Status:** ✅ Módulo concluído.
 
 # Módulo 5 — Programação Orientada a Objetos (POO) ⬜
 
