@@ -311,8 +311,8 @@ Desenvolver uma base capaz de:
 - ✅ Módulo 1 — Fundamentos do Python
 - ✅ Módulo 2 — Estruturas de Dados, Arquivos e Erros
 - ✅ Módulo 3 — Requests e APIs
-- 🟨 Módulo 4 — SQLite3
-- ⬜ Módulo 5 — POO
+- ✅ Módulo 4 — SQLite3
+- 🟨 Módulo 5 — POO
 - ⬜ Módulo 6 — Bibliotecas e Organização
 - ⬜ Módulo 7 — Playwright
 - ⬜ Módulo 8 — RPA
