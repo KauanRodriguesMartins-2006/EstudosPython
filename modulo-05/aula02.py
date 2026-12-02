@@ -1,7 +1,7 @@
 while True:
     menu = int(input("""
 ========================
-        Aula 08
+        Aula 02
 ========================    
 
 1. Exercicio 1
@@ -93,15 +93,18 @@ Opção escolhida: """))
 
         p1.adicionar_estoque(5)
         p2.adicionar_estoque(3)
+        print("\n====== Pós alteração ======")
         p1.exibir_informacoes()
         p2.exibir_informacoes()
 
         p1.vender(4)
         p2.vender(3)
+        print("\n====== Pós alteração ======")
         p1.exibir_informacoes()
         p2.exibir_informacoes()
 
-        p2.vender(2)   
+        p2.vender(2) 
+        print("\n====== Pós alteração ======")  
         p2.exibir_informacoes()
                 
             
