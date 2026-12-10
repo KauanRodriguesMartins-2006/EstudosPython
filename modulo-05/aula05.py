@@ -128,17 +128,17 @@ def desafio():
     conta2.consultar_saldo()
 
     # === Teste de depósito ===
-    conta1.depositar(250)      # válido
-    conta2.depositar(100)      # válido
-    conta2.depositar(-50)      # inválido: negativo
-    conta2.depositar(0)        # inválido: zero
+    conta1.depositar(250)      
+    conta2.depositar(100)     
+    conta2.depositar(-50)     
+    conta2.depositar(0)        
 
     # === Teste de saque ===
-    conta1.sacar(300)          # válido
-    conta2.sacar(200)          # válido
-    conta2.sacar(0)            # inválido: zero
-    conta2.sacar(-20)          # inválido: negativo
-    conta2.sacar(900)          # inválido: maior que o saldo
+    conta1.sacar(300)          
+    conta2.sacar(200)         
+    conta2.sacar(0)           
+    conta2.sacar(-20)         
+    conta2.sacar(900)          
 
     # === Consulta final ===
     conta1.consultar_saldo()
